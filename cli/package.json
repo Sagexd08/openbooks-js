@@ -1,0 +1,36 @@
+{
+  "name": "@lumeo_hq/openbooks",
+  "version": "0.2.3",
+  "description": "Open Books: financial documents in, one proven JSON per file out (or a typed refusal). `npm i @lumeo_hq/openbooks` installs every JS package and the Python engine.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sagexd08/openbooks-js.git",
+    "directory": "cli"
+  },
+  "type": "module",
+  "bin": {
+    "openbooks": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "scripts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.mjs"
+  },
+  "dependencies": {
+    "@lumeo_hq/openbooks-core": "workspace:*",
+    "@lumeo_hq/openbooks-statements": "workspace:*",
+    "@lumeo_hq/openbooks-gateways": "workspace:*",
+    "@lumeo_hq/openbooks-tax": "workspace:*",
+    "@lumeo_hq/openbooks-doctor": "workspace:*",
+    "commander": "^14.0.0"
+  }
+}
